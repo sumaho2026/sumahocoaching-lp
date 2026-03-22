@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>スマホ習慣改善ミニマニュアル</title>
+  <meta name="description" content="子どもの未来を守るスマホ習慣改善ミニマニュアル。環境設定と習慣設計で、家庭ごとの最適なスマホルールづくりをサポートします。" />
+  
+  <style>
+    :root {
+      --main: #f97316;
+      --main-dark: #ea580c;
+      --sub: #fff7ed;
+      --text: #333;
+      --muted: #666;
+      --bg: #fffaf5;
+      --line: #06C755;
+      --white: #ffffff;
+      --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+      --radius: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Hiragino Sans", "Noto Sans JP", sans-serif;
+      line-height: 1.8;
+      color: var(--text);
+      background: linear-gradient(to bottom, #fffaf5 0%, #ffffff 30%, #ffffff 100%);
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    .hero {
+      padding: 70px 20px 50px;
+      text-align: center;
+      background: linear-gradient(135deg, #fff7ed, #ffffff);
+    }
+
+    .badge {
+      display: inline-block;
+      background: #ffedd5;
+      color: var(--main-dark);
+      font-weight: 700;
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 14px;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(28px, 5vw, 44px);
+      line-height: 1.4;
+      margin: 0 0 14px;
+      color: #222;
+    }
+
+    .hero-sub {
+      font-size: 18px;
+      color: var(--muted);
+      margin: 0 auto 28px;
+      max-width: 680px;
+    }
+
+    .hero-box {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--white);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 28px 22px;
+      border: 1px solid #fde6d3;
+    }
+
+    .hero-box p {
+      margin: 0;
+      font-size: 17px;
+    }
+
+    .highlight {
+      font-weight: 700;
+      color: var(--main);
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 14px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: 28px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 15px 24px;
+      border-radius: 12px;
+      font-weight: 700;
+      transition: 0.25s ease;
+    }
+
+    .btn-main {
+      background: var(--main);
+      color: white;
+      box-shadow: 0 8px 20px rgba(249, 115, 22, 0.25);
+    }
+
+    .btn-main:hover {
+      background: var(--main-dark);
+      transform: translateY(-2px);
+    }
+
+    .btn-sub {
+      background: white;
+      color: var(--main-dark);
+      border: 1px solid #fdba74;
+    }
+
+    .btn-sub:hover {
+      background: #fff7ed;
+      transform: translateY(-2px);
+    }
+
+    .section-wrap {
+      padding: 50px 0;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .section-title h2 {
+      font-size: 30px;
+      margin: 0 0 10px;
+    }
+
+    .section-title p {
+      color: var(--muted);
+      margin: 0;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 24px 22px;
+      border: 1px solid #f5e7da;
+    }
+
+    .card h3 {
+      margin-top: 0;
+      margin-bottom: 14px;
+      font-size: 20px;
+      line-height: 1.5;
+      color: #222;
+    }
+
+    .num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: var(--main);
+      color: white;
+      font-size: 15px;
+      font-weight: 700;
+      margin-right: 10px;
+      vertical-align: middle;
+    }
+
+    .box {
+      background: var(--sub);
+      padding: 14px 16px;
+      border-radius: 12px;
+      margin: 12px 0;
+      border: 1px solid #fed7aa;
+    }
+
+    .box p,
+    .card p {
+      margin: 0 0 10px;
+    }
+
+    .card p:last-child,
+    .box p:last-child {
+      margin-bottom: 0;
+    }
+
+    .cta {
+      margin: 60px 0 30px;
+      background: linear-gradient(135deg, var(--main), var(--main-dark));
+      color: white;
+      border-radius: 22px;
+      padding: 36px 24px;
+      text-align: center;
+      box-shadow: 0 14px 35px rgba(249, 115, 22, 0.28);
+    }
+
+    .cta .small {
+      display: inline-block;
+      background: rgba(255,255,255,0.18);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 14px;
+      margin-bottom: 14px;
+      font-weight: 700;
+    }
+
+    .cta h2 {
+      font-size: clamp(24px, 4vw, 34px);
+      margin: 0 0 14px;
+      color: white;
+    }
+
+    .cta p {
+      margin: 0 0 22px;
+      font-size: 17px;
+    }
+
+    .line-btn {
+      display: inline-block;
+      background: var(--line);
+      color: white;
+      font-weight: 700;
+      padding: 16px 28px;
+      border-radius: 12px;
+      font-size: 16px;
+      transition: 0.25s ease;
+      box-shadow: 0 8px 20px rgba(6, 199, 85, 0.25);
+    }
+
+    .line-btn:hover {
+      transform: translateY(-2px);
+      opacity: 0.95;
+    }
+
+    .note {
+      margin-top: 14px;
+      font-size: 14px;
+      opacity: 0.95;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 40px;
+      padding: 30px 20px 50px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .footer strong {
+      color: #333;
+    }
+
+    @media (max-width: 768px) {
+      .hero {
+        padding: 50px 16px 30px;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      .card {
+        padding: 20px 18px;
+      }
+
+      .hero-sub {
+        font-size: 16px;
+      }
+
+      .hero-box p,
+      .cta p,
+      .card p {
+        font-size: 15px;
+      }
+
+      .btn,
+      .line-btn {
+        width: 100%;
+        max-width: 340px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="hero">
+    <div class="container">
+      <div class="badge">子どもの未来を守る “使い方設計”</div>
+      <h1>スマホ習慣改善<br>ミニマニュアル</h1>
+      <p class="hero-sub">
+        スマホ問題は「気合い」や「我慢」ではなく、<br>
+        <span class="highlight">環境設定 × 習慣設計</span>で改善できます。
+      </p>
+
+      <div class="hero-box">
+        <p>
+          「やめなさい」と言わなくても変わる家庭には、共通して
+          <span class="highlight">仕組み</span>があります。<br>
+          このページでは、今日からできる実践ポイントをわかりやすくまとめました。
+        </p>
+      </div>
+
+      <div class="hero-buttons">
+        <a href="#manual" class="btn btn-sub">内容を見る</a>
+        <a href="https://line.me/R/ti/p/@369amsri" class="btn btn-main" target="_blank" rel="noopener noreferrer">LINEで無料相談する</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="manual">
+    <section class="section-wrap">
+      <div class="section-title">
+        <h2>まずはこの9ステップ</h2>
+        <p>無理なく続けられる、家庭で実践しやすい改善法です。</p>
+      </div>
+
+      <div class="grid">
+
+        <div class="card">
+          <h3><span class="num">0</span>このマニュアルの考え方</h3>
+          <p>
+            スマホ問題は「意志」だけでは解決しません。<br>
+            <span class="highlight">環境（設定）× 習慣（行動設計）</span>で解決します。
+          </p>
+        </div>
+
+        <div class="card">
+          <h3><span class="num">1</span>まず知るべき“3つの真実”</h3>
+          <div class="box">
+            <p>✔ スマホは「依存するように設計」されている</p>
+            <p>✔ 使用しやすい環境が自然と作られている</p>
+            <p>✔ 人の行動は45%が習慣化されている</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3><span class="num">2</span>最初にやるべき最低限の設定</h3>
+          <div class="box">
+            <p>✔ 通知：すべてOFF</p>
+            <p>✔ アプリアイコンを単色にする</p>
+            <p>✔ ホーム画面：学習アプリのみ</p>
+          </div>
+          <p><span class="highlight">強制ではなく“使うまでの導線”を消す</span>ことが大切です。</p>
+        </div>
+
+        <div class="card">
+          <h3><span class="num">3</span>たった1つの習慣で変わる</h3>
+          <p>▶ スマホ収納ボックスを作る</p>
+          <p><span class="highlight">スマホの持ち上げ回数が激減</span>します。</p>
+        </div>
+
+        <div class="card">
+          <h3><span class="num">4</span>賢くなる使い方</h3>
+          <p>✖ 手に取る → 使う → 終わり</p>
+          <p>● 考える → 手に取る → 使う → アウトプット</p>
+          <div class="box">
+            <p>例：仮説 → 検証 → 説明 → 習得</p>
+          </div>
+          <p><span class="highlight">アウトプット＝習得への近道</span></p>
+        </div>
+
+        <div class="card">
+          <h3><span class="num">5</span>親子ルールで大事なこと</h3>
+          <div class="box">
+            <p>✔ 子どもが決める</p>
+            <p>✔ 破った際の代案まで準備する</p>
+            <p>✔ 小さく始める</p>
+          </div>
+          <p><span class="highlight">守れないのは本人のせいではなく、設計ミス</span>です。</p>
+        </div>
+
+        <div class="card">
+          <h3><span class="num">6</span>絶対NGな使い方</h3>
+          <div class="box">
+            <p>✔ 朝起きてすぐスマホ</p>
+            <p>✔ 寝る前スマホ</p>
+            <p>✔ 食事中スマホ</p>
+          </div>
+          <p>学力・睡眠・会話が崩れやすくなります。</p>
+        </div>
+
+        <div class="card">
+          <h3><span class="num">7</span>よくある失敗</h3>
+          <div class="box">
+            <p>✔ いきなり厳しくする</p>
+            <p>✔ 親が一方的に決める</p>
+            <p>✔ 守れないと怒る</p>
+          </div>
+          <p><span class="highlight">→ 隠れて使うようになる</span>リスクがあります。</p>
+        </div>
+
+        <div class="card">
+          <h3><span class="num">8</span>ここまでできた人へ</h3>
+          <p>ここまでで大きく改善できます。ですが、実際には…</p>
+          <div class="box">
+            <p>✔ 守らない</p>
+            <p>✔ 継続できない</p>
+            <p>✔ 家庭ごとに正解が違う</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3><span class="num">9</span>次のステップ</h3>
+          <p>本当に変わる家庭は、次の3つまで設計しています。</p>
+          <div class="box">
+            <p>✔ 個別設計</p>
+            <p>✔ 習慣の仕組み化</p>
+            <p>✔ 親の関わり方の最適化</p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="cta">
+        <div class="small">＼ 先着30名限定 ／</div>
+        <h2>スマホ習慣改善コーチング（60分）無料</h2>
+        <p>
+          公式LINEで<br>
+          <strong>「受講」</strong>とメッセージしてください
+        </p>
+        <a href="https://line.me/R/ti/p/@369amsri" class="line-btn" target="_blank" rel="noopener noreferrer">
+          LINEで無料相談する
+        </a>
+        <div class="note">
+          「知っている」だけでは変わりません。<br>
+          “仕組み”を作った家庭だけが変わります。
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p><strong>スマホ習慣改善ミニマニュアル</strong></p>
+    <p>子どもの未来を守るために、家庭に合ったルール設計を。</p>
+  </footer>
+
+</body>
+</html>
